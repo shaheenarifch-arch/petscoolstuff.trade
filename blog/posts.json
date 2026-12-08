@@ -106,5 +106,19 @@
     "archetype": "authority_guide",
     "risk_level": "low",
     "requires_human_review": false
+  },
+  {
+    "keyword": "how to install baby gate on stairs",
+    "title": "How to Install Baby Gate on Stairs: Safe Setup Guide",
+    "description": "Learn how to install baby gate on stairs for kids and pets: tools, mounting steps, safety checks, common mistakes and fixes for wobbly or sagging gates.",
+    "file": "how-to-install-baby-gate-on-stairs.html",
+    "date": "2026-12-07",
+    "archetype": "how_to",
+    "archetype_confidence": 0.83,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.85
   }
 ]
