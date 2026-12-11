@@ -120,5 +120,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.85
+  },
+  {
+    "keyword": "best frame glasses for small faces under $50",
+    "title": "Best Frame Glasses for Small Faces Under $50: Guide",
+    "description": "Best frame glasses for small faces under $50: eight frame styles by use case, how to read size details, and what to check before you buy them.",
+    "file": "best-frame-glasses-for-small-faces-under-50.html",
+    "date": "2026-12-11",
+    "archetype": "best_products",
+    "archetype_confidence": 0.97,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.71
   }
 ]
