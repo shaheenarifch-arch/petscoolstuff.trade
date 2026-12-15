@@ -134,5 +134,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.26
+  },
+  {
+    "keyword": "best cordless pet hair vacuum",
+    "title": "Best Cordless Pet Vacuum: 4 Options Compared",
+    "description": "Compare four cordless pet hair vacuums, stick and handheld, for sofas, bedding and floors by listed suction, runtime and features before you choose one.",
+    "file": "best-cordless-pet-hair-vacuum.html",
+    "date": "2026-12-15",
+    "archetype": "best_products",
+    "archetype_confidence": 0.59,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.26
   }
 ]
