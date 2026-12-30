@@ -1,0 +1,14 @@
+# Pages always check for a new version, so a deploy shows at once.
+# Photos, fonts, styles and scripts stay cached for speed (styles and scripts carry ?v= in their address).
+# Help: https://developers.cloudflare.com/pages/configuration/headers/
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Content-Type-Options: nosniff
+
+/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=604800
+
+/images/*
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
