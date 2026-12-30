@@ -8,7 +8,7 @@ The header and footer are copied from index.html. The blog list has its own temp
 import pathlib
 import re
 
-V = "20261230a"
+V = "20261230b"
 MARK = "/assets/css/pages.css"
 SKIP = {"index.html", "blog/index.html"}
 # Old page-layout styles that the new stylesheet replaces.

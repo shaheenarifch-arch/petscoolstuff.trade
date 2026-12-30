@@ -15,7 +15,7 @@ body.pg{--accent:var(--blue);--accent-text:var(--blue);--text:var(--ink);--muted
 .pg-head .gv-meta{display:flex;gap:18px}
 
 .pg article{font-size:18px;line-height:1.62}
-.pg article>*:not(.pg-head):not(.hero-image):not(.post-hero):not(.gsx-hero):not(.wide){max-width:min(760px,100% - 2*var(--pad));margin-inline:auto}
+.pg main>article>*:not(.pg-head):not(.hero-image):not(.post-hero):not(.gsx-hero):not(.wide){max-width:min(760px,100% - 2*var(--pad));margin-inline:auto}
 .pg article>.hero-image,.pg article>.post-hero,.pg article>.gsx-hero{width:min(1080px,100% - 2*var(--pad));margin:calc(-1*clamp(76px,13vw,200px)) auto 34px}
 .pg .hero-image img,.pg .post-hero img,.pg .gsx-hero img{width:100%!important;height:auto!important;aspect-ratio:1200/630!important;object-fit:cover;border-radius:28px!important}
 .pg figcaption{margin-top:9px;font-size:16px;line-height:1.4;color:var(--soft)}
@@ -26,7 +26,8 @@ body.pg{--accent:var(--blue);--accent-text:var(--blue);--text:var(--ink);--muted
 .pg article h3{font-size:22px;line-height:1.25;font-weight:800;margin-top:30px;margin-bottom:8px}
 .pg article h4{font-size:19px;margin-top:24px;margin-bottom:6px}
 .pg article p{margin-top:0;margin-bottom:17px}
-.pg .pg-head p{margin-bottom:0}
+.pg article .pg-head p{margin-top:16px;margin-bottom:0}
+.pg main>article>.pg-head:not(.has-photo)+*{margin-top:28px}
 .pg article ul,.pg article ol{margin-top:0;margin-bottom:20px;padding-left:1.3em}
 .pg article li{margin:6px 0;padding-left:4px}
 .pg article li::marker{color:var(--blue);font-weight:800}
@@ -85,7 +86,7 @@ body.pg{--accent:var(--blue);--accent-text:var(--blue);--text:var(--ink);--muted
 .pg .faq,.pg .gsx-faq{display:block;max-width:none;margin-top:16px}
 .pg .faq details,.pg .gsx-faq details{border:0;border-top:2px solid var(--ink);background:none;border-radius:0;padding:0}
 .pg .faq details:last-child,.pg .gsx-faq details:last-child{border-bottom:2px solid var(--ink)}
-.pg details summary{font-weight:700;cursor:pointer;padding:16px 0}
+.pg main details summary{font-weight:700;cursor:pointer;padding:16px 0}
 .pg .back{margin-top:46px;font-weight:700}
 .pg .chambelli-store{padding-block:36px!important}
 .pg article.simple{padding-bottom:clamp(56px,7vw,100px)}
