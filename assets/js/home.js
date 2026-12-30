@@ -1,4 +1,4 @@
-/* PetsCoolStuff home page.
+/* PetsCoolStuff, every page (the hero line and product rows are on the home page only).
    You / Dog / Cat buttons: recolour the page the way each animal roughly sees it. The dog view uses the standard
    red-green colour blindness matrix (vets compare dog colour vision to it); the cat view is the same, paler.
    Sources: https://vcahospitals.com/know-your-pet/do-dogs-see-color and https://vcahospitals.com/know-your-pet/do-cats-see-color */
@@ -34,7 +34,8 @@
       else if (/^#[0-9a-f]{6}$/i.test(base[n])) root.style.setProperty('--' + n, see(base[n], eye));
     });
     document.querySelectorAll('[data-look]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.look === eye)); });
-    document.getElementById('see').textContent = SAY[eye];
+    var line = document.getElementById('see');
+    if (line) line.textContent = SAY[eye];
   }
   document.querySelectorAll('[data-look]').forEach(function (b) { b.addEventListener('click', function () { look(b.dataset.look); }); });
 
